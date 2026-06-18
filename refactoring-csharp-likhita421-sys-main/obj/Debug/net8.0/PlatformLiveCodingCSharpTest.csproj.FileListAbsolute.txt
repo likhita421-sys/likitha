@@ -1,0 +1,5 @@
+C:\Users\likhi\Downloads\refactoring-csharp-likhita421-sys-main\refactoring-csharp-likhita421-sys-main\obj\Debug\net8.0\PlatformLiveCodingCSharpTest.csproj.AssemblyReference.cache
+C:\Users\likhi\Downloads\refactoring-csharp-likhita421-sys-main\refactoring-csharp-likhita421-sys-main\obj\Debug\net8.0\PlatformLiveCodingCSharpTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\likhi\Downloads\refactoring-csharp-likhita421-sys-main\refactoring-csharp-likhita421-sys-main\obj\Debug\net8.0\PlatformLiveCodingCSharpTest.AssemblyInfoInputs.cache
+C:\Users\likhi\Downloads\refactoring-csharp-likhita421-sys-main\refactoring-csharp-likhita421-sys-main\obj\Debug\net8.0\PlatformLiveCodingCSharpTest.AssemblyInfo.cs
+C:\Users\likhi\Downloads\refactoring-csharp-likhita421-sys-main\refactoring-csharp-likhita421-sys-main\obj\Debug\net8.0\PlatformLiveCodingCSharpTest.csproj.CoreCompileInputs.cache
